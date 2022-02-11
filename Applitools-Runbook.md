@@ -1,5 +1,5 @@
 ## Background
-We recently added starter infrastructure for running visual regression tests (e.g. VRT) on our documentation website using Applitools.
+We recently added starter infrastructure for running visual regression tests (e.g. VRT) on the [Paste documentation website](https://paste.twilio.design/) using [Applitools](https://applitools.com/).
 
 We are running these VRT in our current website tests workflow, using [Cypress.io](https://docs.cypress.io/ "Learn more and view Cypress.io documentation") and [`@applitools/eyes-cypress`](https://www.npmjs.com/package/@applitools/eyes-cypress "Learn more and view applitools eyes for Cypress.io documentation").
 
@@ -9,7 +9,7 @@ Ensure you have access to Applitools and that you are added to the `Paste` team.
 
 ### Finding your personal Applitools API key
 
-1. log in to your applitools account
+1. Log in to your Applitools account
 2. Locate the `User` menu in the top right corner of the window
 3. Click the menu to open, and select the option `My API Key`
 4. Copy the key and move on to adding environment variables.
