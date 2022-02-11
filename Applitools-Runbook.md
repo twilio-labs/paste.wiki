@@ -1,5 +1,3 @@
-# Applitools Runbook
-
 ## Getting Started
 
 Ensure you have access to Applitools and that you are added to the `Paste` team. If you do not have access, please request from one of the team leads.
