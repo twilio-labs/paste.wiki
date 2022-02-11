@@ -11,9 +11,8 @@ Ensure you have access to Applitools and that you are added to the `Paste` team.
 3. Click the menu to open, and select the option `My API Key`
 4. Copy the key and move on to adding environment variables.
 
-> ![locate menu](../assets/images/menu.png)
-
-> ![locate api key](../assets/images/view_key.png)
+> <img width="1792" alt="menu" src="https://user-images.githubusercontent.com/18120906/153527942-75ffb375-d7bc-4b64-b877-07ac6c232dfc.png">
+> <img width="1756" alt="view_key" src="https://user-images.githubusercontent.com/18120906/153527955-ee57e6a9-d3b2-4527-b125-fb20b82233d0.png">
 
 ### Add local environment variables
 
@@ -40,7 +39,7 @@ Ensure that you have all the above required environment variables.
 
 The Applitools VRT check runs as a part of our cypress e2e tests.
 
-If `USE_CYPRESS_EYES` is set to `false`, Applitools will not check for visual regressions. The checks currently run programmatically, meaning the tool will only check for regressions if we explicitly instruct the test to do so.
+If `USE_CYPRESS_EYES` is `false`, Applitools will not check for visual regressions. The checks currently run programmatically, meaning the tool will only check for regressions if we explicitly instruct the test to do so.
 
 1. In the root `.env` file, update the value of `USE_CYPRESS_EYES` to be `true`
 2. Start Cypress.io[<sup>1</sup>](#1) by running `yarn test:website-gui`
@@ -55,4 +54,5 @@ If `USE_CYPRESS_EYES` is set to `false`, Applitools will not check for visual re
 
 Below is a flow chart illustrating possible possible results of the VRT run and actions that should be taken.
 
-![locate api key](../Desktop/applitools_workflow.png)
+![applitools_workflow](https://user-images.githubusercontent.com/18120906/153528014-ed80ed14-fda4-4843-bcfe-890072fbe539.png)
+
